@@ -1,0 +1,12 @@
+{
+  "lean_version": "4.36.0",
+  "theorem": "quota_overage_u32_equiv",
+  "allowed_axioms": ["propext", "Quot.sound"],
+  "elaborated_type_sha256": "a0756d68b8082d0f02e329f38cd660470fd002d430ae4bc405e16de784fac80f",
+  "statement_sha256": "e315792515f423c83cf2f04c07026a9c6b10e8003ef697ed5a9d7c0365a36ccd",
+  "source_sha256": {
+    "Equiv.lean": "71452d21d44fca1d3e88e70032e4f7f4e678750c9a9689daef19e64655ed083e",
+    "legacy.py": "11acc16fb5fc9697fe1dbcfab16772b38e2a832b5813a5398e10b5113ca691ec",
+    "ported.rs": "810fac3cdc6e5cd0a3a7d3efcc654f1a34e1fba0b5878ae8d30415d89f93ffb6"
+  }
+}
